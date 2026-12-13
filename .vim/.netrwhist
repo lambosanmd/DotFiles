@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =9
+let g:netrw_dirhist_9='/mnt/dados/Projetos/MyLang'
+let g:netrw_dirhist_8='/home/jonas/.config/clangd'
+let g:netrw_dirhist_7='/home/jonas/.config'
+let g:netrw_dirhist_6='/home/jonas'
+let g:netrw_dirhist_5='/home/jonas/.vim'
+let g:netrw_dirhist_4='/mnt/dados/Projetos/MyLang'
+let g:netrw_dirhist_3='/mnt/dados/Projetos/CString'
+let g:netrw_dirhist_2='/home/jonas/.vim'
+let g:netrw_dirhist_1='/home/jonas/.config/ranger'
+let g:netrw_dirhist_0='/home/jonas/.config/sxhkd'

@@ -1,0 +1,22 @@
+#!/bin/sh
+
+bspc monitor -d 1 2 3 4 5 6 7 8 9 10
+
+bspc config border_width        2
+bspc config window_gap          10
+bspc config split_ratio         0.5
+bspc config focus_follows_pointer   true
+bspc config borderless_monocle  true
+bspc config gapeless_monocle    true
+
+bspc rule -a Brave-origin desktop=^2 follow=on
+bspc rule -a Edge state=floating
+
+# turn off black screen
+xset s off
+xset -dpms
+xset s noblank
+
+feh --bg-scale ~/.config/bspwm/bg.jpg &
+sxhkd &
+

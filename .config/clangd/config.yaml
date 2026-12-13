@@ -1,0 +1,12 @@
+If:
+  PathMatch: .*\.c$
+CompileFlags:
+  Add: [-std=c23]
+
+---
+If:
+  PathMatch: .*\.h$
+CompilerFlags:
+  Add: [-xc, -std=c23, -Wno-pragma-once-outside-header]
+
+
